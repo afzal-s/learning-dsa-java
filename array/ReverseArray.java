@@ -1,5 +1,3 @@
-package com.datastructurealgorithms.array;
-
 import java.util.Arrays;
 
 public class ReverseArray {

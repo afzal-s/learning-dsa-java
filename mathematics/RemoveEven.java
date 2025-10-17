@@ -1,5 +1,3 @@
-package com.datastructurealgorithms.mathematics;
-
 import java.util.Arrays;
 
 public class RemoveEven {

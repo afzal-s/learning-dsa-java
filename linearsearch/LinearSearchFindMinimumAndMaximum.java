@@ -1,5 +1,3 @@
-package com.datastructurealgorithms.linearsearch;
-
 public class LinearSearchFindMinimumAndMaximum {
 	public static void main(String[] args) {
 		int[] arr = {2, 4, 6, 3, 5, 8};

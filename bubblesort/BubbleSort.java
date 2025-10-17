@@ -1,5 +1,3 @@
-package com.kunal.datastructure;
-
 import java.util.Arrays;
 
 public class BubbleSort {

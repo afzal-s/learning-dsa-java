@@ -1,5 +1,3 @@
-package com.datastructurealgorithms.binarysearch;
-
 public class BinarySearchNextGreatestLetter {
 	public static void main(String[] args) {
 		char[] inputs = {'c', 'f', 'j', 'l', 'm'};

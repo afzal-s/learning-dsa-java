@@ -1,5 +1,3 @@
-package com.datastructurealgorithms.array;
-
 public class Array2D {
     public static void main(String[] args) {
         int[][] accounts = {{1,2,3},{3,2,1},{2,3,56,7}};

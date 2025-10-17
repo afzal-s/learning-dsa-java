@@ -1,5 +1,3 @@
-package com.datastructurealgorithms.binarysearch;
-
 import java.util.Arrays;
 
 public class FindFirstAndLastPositionOfElement {

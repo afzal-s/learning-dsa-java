@@ -1,5 +1,3 @@
-package com.datastructurealgorithms.binarysearch;
-
 public class FindPositionOfElementInInfiniteArray {
     public static void main(String[] args) {
         int[] array = {2, 3, 5, 6, 7, 8, 9, 14, 16, 18, 20, 21, 24, 28, 31, 34, 36, 38};

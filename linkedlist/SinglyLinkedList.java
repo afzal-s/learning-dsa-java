@@ -1,5 +1,3 @@
-package com.datastructurealgorithms.linkedlist;
-
 public class SinglyLinkedList {
     private ListNode head;
 

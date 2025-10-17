@@ -1,5 +1,3 @@
-package com.datastructurealgorithms.binarysearch;
-
 public class OrderAgnosticBinarySearch {
 	public static void main(String[] args) {
 		int[] arr = {-18, -16, -4, 0, 2, 3, 6, 8, 14, 20, 24};

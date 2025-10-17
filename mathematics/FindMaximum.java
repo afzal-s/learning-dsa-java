@@ -1,5 +1,3 @@
-package com.datastructurealgorithms.mathematics;
-
 public class FindMaximum {
     public static void main(String[] args) {
         int[] numbers = {5, 8, 3, 7, 89, 11};

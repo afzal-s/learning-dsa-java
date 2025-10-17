@@ -1,5 +1,3 @@
-package com.datastructurealgorithms.array;
-
 public class Palindrome {
     public static void main(String[] args) {
         String word = "P0";

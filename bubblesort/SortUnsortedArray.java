@@ -1,5 +1,3 @@
-package com.datastructurealgorithms.bubblesort;
-
 import java.util.Arrays;
 
 public class SortUnsortedArray {

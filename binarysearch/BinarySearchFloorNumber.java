@@ -1,5 +1,3 @@
-package com.datastructurealgorithms.binarysearch;
-
 public class BinarySearchFloorNumber {
 	
 	public static void main(String[] args) {

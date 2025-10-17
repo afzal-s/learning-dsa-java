@@ -1,5 +1,3 @@
-package com.datastructurealgorithms.binarysearch;
-
 public class FindPeakIndexInMountainArray {
 
 

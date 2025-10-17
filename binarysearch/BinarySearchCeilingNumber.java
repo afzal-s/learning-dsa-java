@@ -1,5 +1,3 @@
-package com.datastructurealgorithms.binarysearch;
-
 public class BinarySearchCeilingNumber {
 	
 	public static void main(String[] args) {

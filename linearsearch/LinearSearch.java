@@ -1,5 +1,3 @@
-package com.datastructurealgorithms.linearsearch;
-
 public class LinearSearch {
 	public static void main(String[] args) {
 		int[] numberArray = {23, 43, 53, 67, 43, 3, 9, 87, -21, 26};
